@@ -6,7 +6,7 @@ Hello, welcome to Template parameter naming convention. This is the page where y
 |n_ |no units| number of ___||
 |b_ |m| distance between ___||
 |h_ |m| height of ___| vertical length of object|
-|L_ |m| Length of ___| L (l) is cannot be distinguished from uppercase i (I), so we use capital L|
+|L_ |m| Length of ___| Lower case L (l) is cannot be distinguished from uppercase i (I), so we use capital L|
 |w_ |m| width of ____||
 |t_ |m| thickness of ____||
 |d_ |m| diameter of ___||
@@ -19,7 +19,7 @@ Hello, welcome to Template parameter naming convention. This is the page where y
 |----------------|:---------:|:-------------------:|:----------------:|
 |sdr             |no units   |standard dimensional ratio| od/thickness of pipe|
 |od              |m          | outer diameter      | |
-|L_pipe |m          |length of pipe       |L (l) is cannot be distinguished from uppercase i (I), so we use capital L |
+|L_pipe |m          |length of pipe       |Lowercase L (l) is cannot be distinguished from uppercase i (I), so we use capital L |
 |oal_            |m          |overall length       |usually used for tees and elbows|
 
 ## Private Variables
