@@ -1,4 +1,4 @@
-Hello, welcome to Template parameter naming convention. This is the page where you will learn about how to name parameters and have it engrained in your brain forever. :)
+Hello! Welcome to Template parameter naming convention.
 
 | Parameter Name | Units| Description| Additional Notes|
 |:---:|:---:|:---:|:---:|
@@ -15,12 +15,12 @@ Hello, welcome to Template parameter naming convention. This is the page where y
 
 ## Naming Pipe Parameters
 
-| Parameter Name | Units     |     Description     | Additional Notes |
-|----------------|:---------:|:-------------------:|:----------------:|
-|sdr             |no units   |standard dimensional ratio| od/thickness of pipe|
-|od              |m          | outer diameter      | |
-|L_pipe |m          |length of pipe       |Lowercase L (l) is cannot be distinguished from uppercase i (I), so we use capital L |
-|oal_            |m          |overall length       |usually used for tees and elbows|
+|Parameter Name |Units |Description |Additional Notes |
+|:---:|:---:|:---:|:---:|
+|sdr |no units |standard dimensional ratio | od/thickness of pipe |
+|od |m |outer diameter | |
+|L_pipe |m |length of pipe |Lowercase L (l) is cannot be distinguished from uppercase i (I), so we use capital L |
+|oal_ |m |overall length |usually used for tees and elbows|
 
 ## Private Variables
 
