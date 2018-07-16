@@ -29,7 +29,7 @@ This is a simple example of what a basic pipe parameter should look like.
 ![](pipeexample.png)
 
 
-Here is a more advanced example of a pipe parameter list. This is a CAD of a lfom from the plant entrance tank. As you can see in both images, parameters are described by comments. This is crucial for passing information around since the parameter name cannot fully describe what it is measuring. Comments should be specific and concise as possible and easily understood by anyone (even the non-fusion users).
+Here is a more advanced example of a pipe parameter list. This is a CAD of a lfom from the plant entrance tank. As you can see in both images, parameters are described by comments. This is crucial for passing information around since the parameter names cannot fully describe what is getting measured. Comments should be specific and concise as possible and easily understood by anyone (even the non-fusion users).
 
 ![](lfom1.png)
 
