@@ -22,7 +22,7 @@ When creating a pipe in Fusion 360, every pipe should have these parameters in t
 |od |m |outer diameter | |
 |L_ |m |length of |Lowercase L (l) is cannot be distinguished from uppercase i (I), so we use capital L |
 |oal_ |m |overall length |usually used for tees and elbows|
-|t_pipe|m |Thickness of pipe| t_pipe will always equal to od/sdr. You do not need to make a parameter if you would just like to dimension the thickness to equal od/sdr.|
+|t_pipe|m |Thickness of pipe||
 
 This is a simple example of what a basic pipe parameter should look like.
 
